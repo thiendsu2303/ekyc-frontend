@@ -1,0 +1,152 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "retry": "Retry",
+    "refresh": "Refresh"
+  },
+  "navigation": {
+    "home": "Home",
+    "ekyc": "eKYC",
+    "admin": "Admin",
+    "settings": "Settings"
+  },
+  "ekyc": {
+    "title": "Electronic Know Your Customer",
+    "subtitle": "Please follow the steps to complete verification",
+    "start": {
+      "title": "Start eKYC",
+      "description": "Click the button below to start the identity verification process",
+      "startButton": "Start eKYC",
+      "creatingSession": "Creating session..."
+    },
+    "steps": {
+      "document": "Document",
+      "selfie": "Selfie",
+      "liveness": "Liveness Check",
+      "review": "Result"
+    },
+    "document": {
+      "title": "Upload Document",
+      "description": "Please upload an image of your identity document",
+      "dropzoneText": "Drag and drop files here or click to select",
+      "fileTypes": "Accepted: JPG, PNG, WEBP",
+      "maxSize": "Max size: 10MB",
+      "selectType": "Select document type",
+      "idCard": "ID Card",
+      "passport": "Passport",
+      "driverLicense": "Driver License",
+      "uploadButton": "Upload",
+      "uploading": "Uploading...",
+      "uploadSuccess": "Upload successful",
+      "uploadError": "Upload failed"
+    },
+    "selfie": {
+      "title": "Take Selfie",
+      "description": "Please take a clear portrait photo of yourself",
+      "cameraAccess": "Accessing camera...",
+      "captureButton": "Capture",
+      "retakeButton": "Retake",
+      "capturing": "Capturing...",
+      "captureSuccess": "Photo captured successfully",
+      "captureError": "Failed to capture photo"
+    },
+    "liveness": {
+      "title": "Liveness Check",
+      "description": "Please follow the instructions to verify you are a real person",
+      "instructions": [
+        "Look straight at the camera",
+        "Turn your head to the left",
+        "Turn your head to the right",
+        "Blink your eyes",
+        "Smile"
+      ],
+      "captureButton": "Capture Frame",
+      "framesRequired": "3-5 frames required",
+      "capturing": "Capturing frame...",
+      "captureSuccess": "Frame captured successfully",
+      "captureError": "Failed to capture frame"
+    },
+    "review": {
+      "title": "Verification Result",
+      "description": "Processing your information",
+      "status": {
+        "pending": "Pending",
+        "underReview": "Under Review",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "score": "Score",
+      "processing": "Processing...",
+      "completed": "Completed",
+      "support": "Need help?",
+      "contactSupport": "Contact Support"
+    }
+  },
+  "admin": {
+    "title": "eKYC Administration",
+    "sessions": "Session List",
+    "sessionDetail": "Session Detail",
+    "filters": {
+      "status": "Status",
+      "search": "Search",
+      "dateRange": "Date Range",
+      "apply": "Apply",
+      "clear": "Clear Filters"
+    },
+    "table": {
+      "id": "ID",
+      "status": "Status",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "actions": "Actions"
+    },
+    "actions": {
+      "view": "View Details",
+      "approve": "Approve",
+      "reject": "Reject",
+      "review": "Review"
+    },
+    "decision": {
+      "title": "Decision",
+      "approve": "Approve this session?",
+      "reject": "Reject this session?",
+      "note": "Note",
+      "notePlaceholder": "Enter note (optional)",
+      "confirmApprove": "Confirm Approval",
+      "confirmReject": "Confirm Rejection"
+    }
+  },
+  "errors": {
+    "networkError": "Network connection error",
+    "serverError": "Server error",
+    "validationError": "Data validation error",
+    "fileTooLarge": "File too large",
+    "invalidFileType": "Invalid file type",
+    "cameraAccessDenied": "Cannot access camera",
+    "sessionExpired": "Session expired",
+    "uploadFailed": "Upload failed",
+    "unknownError": "Unknown error"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidFormat": "Invalid format",
+    "fileSize": "File size must be less than {maxSize}",
+    "fileType": "Only image files are accepted",
+    "minLength": "Minimum {min} characters",
+    "maxLength": "Maximum {max} characters"
+  }
+}

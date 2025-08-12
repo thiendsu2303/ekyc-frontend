@@ -1,0 +1,152 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Có lỗi xảy ra",
+    "success": "Thành công",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "submit": "Gửi",
+    "save": "Lưu",
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "view": "Xem",
+    "close": "Đóng",
+    "yes": "Có",
+    "no": "Không",
+    "retry": "Thử lại",
+    "refresh": "Làm mới"
+  },
+  "navigation": {
+    "home": "Trang chủ",
+    "ekyc": "eKYC",
+    "admin": "Quản trị",
+    "settings": "Cài đặt"
+  },
+  "ekyc": {
+    "title": "Xác minh danh tính điện tử",
+    "subtitle": "Vui lòng làm theo các bước để hoàn thành xác minh",
+    "start": {
+      "title": "Bắt đầu eKYC",
+      "description": "Nhấn nút bên dưới để bắt đầu quá trình xác minh danh tính",
+      "startButton": "Bắt đầu eKYC",
+      "creatingSession": "Đang tạo phiên làm việc..."
+    },
+    "steps": {
+      "document": "Giấy tờ",
+      "selfie": "Chụp ảnh",
+      "liveness": "Kiểm tra liveness",
+      "review": "Kết quả"
+    },
+    "document": {
+      "title": "Tải lên giấy tờ",
+      "description": "Vui lòng tải lên ảnh giấy tờ tùy thân của bạn",
+      "dropzoneText": "Kéo thả file vào đây hoặc nhấn để chọn file",
+      "fileTypes": "Chấp nhận: JPG, PNG, WEBP",
+      "maxSize": "Kích thước tối đa: 10MB",
+      "selectType": "Chọn loại giấy tờ",
+      "idCard": "Chứng minh nhân dân",
+      "passport": "Hộ chiếu",
+      "driverLicense": "Giấy phép lái xe",
+      "uploadButton": "Tải lên",
+      "uploading": "Đang tải lên...",
+      "uploadSuccess": "Tải lên thành công",
+      "uploadError": "Tải lên thất bại"
+    },
+    "selfie": {
+      "title": "Chụp ảnh chân dung",
+      "description": "Vui lòng chụp ảnh chân dung rõ ràng của bạn",
+      "cameraAccess": "Đang truy cập camera...",
+      "captureButton": "Chụp ảnh",
+      "retakeButton": "Chụp lại",
+      "capturing": "Đang chụp...",
+      "captureSuccess": "Chụp ảnh thành công",
+      "captureError": "Chụp ảnh thất bại"
+    },
+    "liveness": {
+      "title": "Kiểm tra liveness",
+      "description": "Vui lòng làm theo hướng dẫn để xác minh bạn là người thật",
+      "instructions": [
+        "Nhìn thẳng vào camera",
+        "Quay đầu sang trái",
+        "Quay đầu sang phải",
+        "Chớp mắt",
+        "Mỉm cười"
+      ],
+      "captureButton": "Chụp frame",
+      "framesRequired": "Cần 3-5 frames",
+      "capturing": "Đang chụp frame...",
+      "captureSuccess": "Chụp frame thành công",
+      "captureError": "Chụp frame thất bại"
+    },
+    "review": {
+      "title": "Kết quả xác minh",
+      "description": "Đang xử lý thông tin của bạn",
+      "status": {
+        "pending": "Chờ xử lý",
+        "underReview": "Đang xem xét",
+        "approved": "Đã duyệt",
+        "rejected": "Từ chối"
+      },
+      "score": "Điểm số",
+      "processing": "Đang xử lý...",
+      "completed": "Hoàn thành",
+      "support": "Cần hỗ trợ?",
+      "contactSupport": "Liên hệ hỗ trợ"
+    }
+  },
+  "admin": {
+    "title": "Quản trị eKYC",
+    "sessions": "Danh sách phiên làm việc",
+    "sessionDetail": "Chi tiết phiên làm việc",
+    "filters": {
+      "status": "Trạng thái",
+      "search": "Tìm kiếm",
+      "dateRange": "Khoảng thời gian",
+      "apply": "Áp dụng",
+      "clear": "Xóa bộ lọc"
+    },
+    "table": {
+      "id": "ID",
+      "status": "Trạng thái",
+      "createdAt": "Ngày tạo",
+      "updatedAt": "Cập nhật lần cuối",
+      "actions": "Hành động"
+    },
+    "actions": {
+      "view": "Xem chi tiết",
+      "approve": "Duyệt",
+      "reject": "Từ chối",
+      "review": "Xem xét"
+    },
+    "decision": {
+      "title": "Quyết định",
+      "approve": "Duyệt hồ sơ này?",
+      "reject": "Từ chối hồ sơ này?",
+      "note": "Ghi chú",
+      "notePlaceholder": "Nhập ghi chú (tùy chọn)",
+      "confirmApprove": "Xác nhận duyệt",
+      "confirmReject": "Xác nhận từ chối"
+    }
+  },
+  "errors": {
+    "networkError": "Lỗi kết nối mạng",
+    "serverError": "Lỗi máy chủ",
+    "validationError": "Lỗi xác thực dữ liệu",
+    "fileTooLarge": "File quá lớn",
+    "invalidFileType": "Loại file không hợp lệ",
+    "cameraAccessDenied": "Không thể truy cập camera",
+    "sessionExpired": "Phiên làm việc đã hết hạn",
+    "uploadFailed": "Tải lên thất bại",
+    "unknownError": "Lỗi không xác định"
+  },
+  "validation": {
+    "required": "Trường này là bắt buộc",
+    "invalidFormat": "Định dạng không hợp lệ",
+    "fileSize": "Kích thước file phải nhỏ hơn {maxSize}",
+    "fileType": "Chỉ chấp nhận file ảnh",
+    "minLength": "Tối thiểu {min} ký tự",
+    "maxLength": "Tối đa {max} ký tự"
+  }
+}
